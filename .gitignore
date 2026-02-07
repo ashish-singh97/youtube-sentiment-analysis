@@ -3,6 +3,7 @@ venv/
 myvenv/
 env/
 .venv/
+.csv/
 
 # Python cache
 __pycache__/
